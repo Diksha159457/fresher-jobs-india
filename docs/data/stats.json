@@ -1,15 +1,15 @@
 {
- "run_at": "2026-11-28T10:46:53+00:00",
+ "run_at": "2026-11-29T10:52:29+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 427,
+  "internshala": 425,
   "greenhouse": 12,
   "lever": 17,
   "ashby": 1
  },
  "source_health": {
   "internshala": {
-   "posts": 427,
+   "posts": 425,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 457,
-  "dup_same_id": 28,
-  "dup_exact_key": 6,
+  "input": 455,
+  "dup_same_id": 25,
+  "dup_exact_key": 8,
   "dup_fuzzy": 1,
-  "output": 422,
-  "removed": 35,
+  "output": 421,
+  "removed": 34,
   "examples": {
    "exact_key": [
     {
@@ -59,12 +59,20 @@
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
+     "kept": "Customer Acquisition Associate | Wehire Talent Solutions | Mumbai (internshala)",
+     "dropped": "Customer Acquisition Associate | Wehire Talent Solutions | Mumbai (internshala)"
+    },
+    {
+     "kept": "Customer Acquisition Executive | Wehire Talent Solutions | Mumbai (internshala)",
+     "dropped": "Customer Acquisition Executive | Wehire Talent Solutions | Mumbai (internshala)"
+    },
+    {
+     "kept": "Business Analyst | ViralChilly | Jaipur (internshala)",
      "dropped": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
+     "kept": "Business Analyst | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)"
     },
     {
      "kept": "Finance Dashboard And BI | Fin Maverick | Work from home (internshala)",
@@ -84,40 +92,40 @@
    ]
   }
  },
- "live_posts": 422,
- "new_today": 81,
+ "live_posts": 421,
+ "new_today": 46,
  "by_role": [
   [
    "Sales & Business Development",
-   103
+   97
   ],
   [
    "Software Engineering",
-   90
+   87
   ],
   [
    "Marketing & Content",
-   67
+   68
   ],
   [
    "Operations & Customer Support",
-   55
+   58
   ],
   [
    "Data Science & AI/ML",
-   39
-  ],
-  [
-   "Finance & Accounting",
-   15
+   41
   ],
   [
    "HR & Recruiting",
-   15
+   17
+  ],
+  [
+   "Finance & Accounting",
+   12
   ],
   [
    "Product & Design",
-   10
+   11
   ],
   [
    "DevOps, Cloud & IT",
@@ -129,33 +137,33 @@
   ],
   [
    "Core Engineering",
-   8
+   7
   ],
   [
    "Other",
-   3
+   6
   ]
  ],
  "by_city": [
   [
    "Remote",
-   108
+   113
   ],
   [
    "Mumbai",
-   68
-  ],
-  [
-   "Bengaluru",
-   41
+   66
   ],
   [
    "Multiple",
-   32
+   38
+  ],
+  [
+   "Bengaluru",
+   34
   ],
   [
    "Jaipur",
-   28
+   29
   ],
   [
    "Delhi",
@@ -163,34 +171,34 @@
   ],
   [
    "Pune",
-   18
+   17
   ],
   [
    "Noida",
-   14
+   13
   ],
   [
    "Gurugram",
-   11
+   10
   ],
   [
    "Ahmedabad",
-   9
-  ],
-  [
-   "Chennai",
    8
   ],
   [
-   "Indore",
-   8
-  ],
-  [
-   "Hyderabad",
+   "Kolkata",
    7
   ],
   [
-   "Bhopal",
+   "Chennai",
+   7
+  ],
+  [
+   "Indore",
+   7
+  ],
+  [
+   "Hyderabad",
    6
   ],
   [
@@ -200,23 +208,23 @@
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 4,
-  "posts_tagged": 70,
-  "prompt_tokens": 6336,
-  "completion_tokens": 1994,
+  "requests": 2,
+  "posts_tagged": 37,
+  "prompt_tokens": 3184,
+  "completion_tokens": 891,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.004575,
-  "cost_per_1000_posts_usd": 0.0654
+  "cost_usd": 0.002132,
+  "cost_per_1000_posts_usd": 0.0576
  },
  "llm_totals": {
-  "prompt_tokens": 101797,
-  "completion_tokens": 29954,
-  "posts_tagged": 1172,
-  "cost_usd": 0.070381,
-  "cost_per_1000_posts_usd": 0.0601,
+  "prompt_tokens": 104981,
+  "completion_tokens": 30845,
+  "posts_tagged": 1209,
+  "cost_usd": 0.072513,
+  "cost_per_1000_posts_usd": 0.06,
   "model": "gemini-3.1-flash-lite"
  }
 }
