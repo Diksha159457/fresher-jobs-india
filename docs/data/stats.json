@@ -1,15 +1,15 @@
 {
- "run_at": "2026-11-29T10:52:29+00:00",
+ "run_at": "2026-11-30T12:07:35+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 425,
+  "internshala": 413,
   "greenhouse": 12,
-  "lever": 17,
+  "lever": 15,
   "ashby": 1
  },
  "source_health": {
   "internshala": {
-   "posts": 425,
+   "posts": 413,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
@@ -23,7 +23,7 @@
    "status": "ok"
   },
   "lever": {
-   "posts": 17,
+   "posts": 15,
    "endpoints_ok": 8,
    "endpoints_failed": 1,
    "failed": {
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 455,
-  "dup_same_id": 25,
-  "dup_exact_key": 8,
+  "input": 441,
+  "dup_same_id": 16,
+  "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 421,
-  "removed": 34,
+  "output": 418,
+  "removed": 23,
   "examples": {
    "exact_key": [
     {
@@ -63,20 +63,12 @@
      "dropped": "Customer Acquisition Associate | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Customer Acquisition Executive | Wehire Talent Solutions | Mumbai (internshala)",
-     "dropped": "Customer Acquisition Executive | Wehire Talent Solutions | Mumbai (internshala)"
-    },
-    {
-     "kept": "Business Analyst | ViralChilly | Jaipur (internshala)",
+     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
      "dropped": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)"
     },
     {
-     "kept": "Business Analyst | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)"
-    },
-    {
-     "kept": "Finance Dashboard And BI | Fin Maverick | Work from home (internshala)",
-     "dropped": "Finance Dashboard And BI | Fin Maverick | Work from home (internshala)"
+     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
     },
     {
      "kept": "Software Engineer (CPD) - Winter Intern | Rubrik Job Board | Bangalore (greenhouse)",
@@ -92,78 +84,78 @@
    ]
   }
  },
- "live_posts": 421,
- "new_today": 46,
+ "live_posts": 418,
+ "new_today": 140,
  "by_role": [
   [
    "Sales & Business Development",
-   97
+   90
   ],
   [
    "Software Engineering",
-   87
+   86
   ],
   [
    "Marketing & Content",
-   68
+   74
   ],
   [
    "Operations & Customer Support",
-   58
+   46
   ],
   [
    "Data Science & AI/ML",
-   41
+   43
+  ],
+  [
+   "DevOps, Cloud & IT",
+   16
   ],
   [
    "HR & Recruiting",
-   17
+   16
+  ],
+  [
+   "Product & Design",
+   14
   ],
   [
    "Finance & Accounting",
    12
   ],
   [
-   "Product & Design",
-   11
-  ],
-  [
-   "DevOps, Cloud & IT",
+   "QA & Testing",
    9
   ],
   [
-   "QA & Testing",
-   8
+   "Other",
+   6
   ],
   [
    "Core Engineering",
-   7
-  ],
-  [
-   "Other",
    6
   ]
  ],
  "by_city": [
   [
    "Remote",
-   113
+   121
   ],
   [
    "Mumbai",
-   66
+   67
   ],
   [
    "Multiple",
-   38
+   45
   ],
   [
    "Bengaluru",
-   34
+   35
   ],
   [
    "Jaipur",
-   29
+   25
   ],
   [
    "Delhi",
@@ -171,60 +163,60 @@
   ],
   [
    "Pune",
-   17
+   15
   ],
   [
    "Noida",
-   13
-  ],
-  [
-   "Gurugram",
-   10
-  ],
-  [
-   "Ahmedabad",
-   8
+   12
   ],
   [
    "Kolkata",
-   7
+   11
   ],
   [
-   "Chennai",
-   7
+   "Gurugram",
+   9
   ],
   [
    "Indore",
-   7
-  ],
-  [
-   "Hyderabad",
    6
   ],
   [
-   "Surat",
+   "Bhopal",
    5
+  ],
+  [
+   "Chennai",
+   4
+  ],
+  [
+   "Surat",
+   3
+  ],
+  [
+   "Raipur",
+   3
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 2,
-  "posts_tagged": 37,
-  "prompt_tokens": 3184,
-  "completion_tokens": 891,
+  "requests": 6,
+  "posts_tagged": 102,
+  "prompt_tokens": 9209,
+  "completion_tokens": 2688,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.002132,
-  "cost_per_1000_posts_usd": 0.0576
+  "cost_usd": 0.006334,
+  "cost_per_1000_posts_usd": 0.0621
  },
  "llm_totals": {
-  "prompt_tokens": 104981,
-  "completion_tokens": 30845,
-  "posts_tagged": 1209,
-  "cost_usd": 0.072513,
-  "cost_per_1000_posts_usd": 0.06,
+  "prompt_tokens": 114190,
+  "completion_tokens": 33533,
+  "posts_tagged": 1311,
+  "cost_usd": 0.078847,
+  "cost_per_1000_posts_usd": 0.0601,
   "model": "gemini-3.1-flash-lite"
  }
 }
