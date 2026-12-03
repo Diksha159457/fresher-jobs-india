@@ -1,11 +1,11 @@
 {
- "run_at": "2026-12-01T19:48:13+00:00",
+ "run_at": "2026-12-03T00:57:15+00:00",
  "first_run": false,
  "raw_by_source": {
   "internshala": 420,
   "greenhouse": 10,
   "lever": 16,
-  "ashby": 1
+  "ashby": 0
  },
  "source_health": {
   "internshala": {
@@ -32,22 +32,22 @@
    "status": "ok"
   },
   "ashby": {
-   "posts": 1,
+   "posts": 0,
    "endpoints_ok": 3,
    "endpoints_failed": 1,
    "failed": {
     "rocketlane": "404"
    },
-   "status": "ok"
+   "status": "down"
   }
  },
  "dedupe": {
-  "input": 447,
-  "dup_same_id": 20,
-  "dup_exact_key": 6,
-  "dup_fuzzy": 2,
+  "input": 446,
+  "dup_same_id": 19,
+  "dup_exact_key": 7,
+  "dup_fuzzy": 1,
   "output": 419,
-  "removed": 28,
+  "removed": 27,
   "examples": {
    "exact_key": [
     {
@@ -55,20 +55,24 @@
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Customer Service Associate | Wehire Talent Solutions | Mumbai (internshala)",
-     "dropped": "Customer Service Associate | Wehire Talent Solutions | Mumbai (internshala)"
+     "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
+     "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
      "kept": "Customer Acquisition Associate | Wehire Talent Solutions | Mumbai (internshala)",
      "dropped": "Customer Acquisition Associate | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
+     "kept": "Customer Service Associate | Wehire Talent Solutions | Mumbai (internshala)",
+     "dropped": "Customer Service Associate | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Business Analyst | ViralChilly | Jaipur (internshala)",
+     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
      "dropped": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)"
+    },
+    {
+     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
     },
     {
      "kept": "Talent Acquisition Internship | Paytm | Gurugram, Haryana (lever)",
@@ -76,11 +80,6 @@
     }
    ],
    "fuzzy": [
-    {
-     "kept": "CA Academic Quality Analyst | Verve Advisory Private Limited | Work from home (internshala)",
-     "dropped": "CS Academic Quality Analyst | Verve Advisory Private Limited | Work from home (internshala)",
-     "similarity": 96.3
-    },
     {
      "kept": "Intern - Talent Acquisition | Paytm | Gurugram, Haryana, Noida, Uttar Pradesh (lever)",
      "dropped": "Talent Acquisition Internship | Paytm | Gurugram, Haryana (lever)",
@@ -90,34 +89,34 @@
   }
  },
  "live_posts": 419,
- "new_today": 131,
+ "new_today": 147,
  "by_role": [
   [
    "Sales & Business Development",
-   109
+   108
   ],
   [
    "Software Engineering",
-   88
+   86
   ],
   [
    "Marketing & Content",
-   64
+   67
   ],
   [
    "Operations & Customer Support",
-   46
+   42
   ],
   [
    "Data Science & AI/ML",
-   34
+   36
   ],
   [
    "HR & Recruiting",
-   16
+   19
   ],
   [
-   "Finance & Accounting",
+   "Product & Design",
    14
   ],
   [
@@ -125,30 +124,30 @@
    12
   ],
   [
-   "DevOps, Cloud & IT",
-   12
+   "Finance & Accounting",
+   11
   ],
   [
-   "Product & Design",
-   12
+   "DevOps, Cloud & IT",
+   10
   ],
   [
    "QA & Testing",
-   7
+   8
   ],
   [
    "Core Engineering",
-   5
+   6
   ]
  ],
  "by_city": [
   [
    "Remote",
-   111
+   105
   ],
   [
    "Mumbai",
-   63
+   65
   ],
   [
    "Bengaluru",
@@ -156,72 +155,72 @@
   ],
   [
    "Multiple",
-   41
+   43
   ],
   [
    "Jaipur",
-   32
+   26
   ],
   [
    "Delhi",
-   20
-  ],
-  [
-   "Pune",
-   17
+   24
   ],
   [
    "Noida",
-   15
+   16
+  ],
+  [
+   "Pune",
+   14
   ],
   [
    "Kolkata",
-   9
+   8
   ],
   [
    "Gurugram",
-   8
+   7
+  ],
+  [
+   "Chennai",
+   6
   ],
   [
    "Bhopal",
    6
   ],
   [
-   "Indore",
+   "Hyderabad",
    5
   ],
   [
-   "Hyderabad",
+   "Ahmedabad",
+   5
+  ],
+  [
+   "Indore",
    4
-  ],
-  [
-   "Mohali",
-   3
-  ],
-  [
-   "Surat",
-   3
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 5,
-  "posts_tagged": 96,
-  "prompt_tokens": 8563,
-  "completion_tokens": 2298,
+  "requests": 6,
+  "posts_tagged": 102,
+  "prompt_tokens": 8833,
+  "completion_tokens": 2481,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.005588,
-  "cost_per_1000_posts_usd": 0.0582
+  "cost_usd": 0.00593,
+  "cost_per_1000_posts_usd": 0.0581
  },
  "llm_totals": {
-  "prompt_tokens": 122753,
-  "completion_tokens": 35831,
-  "posts_tagged": 1407,
-  "cost_usd": 0.084435,
-  "cost_per_1000_posts_usd": 0.06,
+  "prompt_tokens": 131586,
+  "completion_tokens": 38312,
+  "posts_tagged": 1509,
+  "cost_usd": 0.090365,
+  "cost_per_1000_posts_usd": 0.0599,
   "model": "gemini-3.1-flash-lite"
  }
 }
