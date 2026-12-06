@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-05T11:04:04+00:00",
+ "run_at": "2026-12-06T10:45:12+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 418,
+  "internshala": 417,
   "greenhouse": 9,
   "lever": 16,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 418,
+   "posts": 417,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 443,
-  "dup_same_id": 18,
+  "input": 442,
+  "dup_same_id": 14,
   "dup_exact_key": 7,
   "dup_fuzzy": 1,
-  "output": 417,
-  "removed": 26,
+  "output": 420,
+  "removed": 22,
   "examples": {
    "exact_key": [
     {
@@ -67,11 +67,11 @@
      "dropped": "Customer Acquisition Associate | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)"
+     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
+     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
      "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
     },
     {
@@ -88,44 +88,44 @@
    ]
   }
  },
- "live_posts": 417,
- "new_today": 151,
+ "live_posts": 420,
+ "new_today": 46,
  "by_role": [
   [
    "Sales & Business Development",
-   108
+   98
   ],
   [
    "Software Engineering",
-   85
+   88
   ],
   [
    "Marketing & Content",
-   68
+   71
   ],
   [
    "Operations & Customer Support",
-   48
+   45
   ],
   [
    "Data Science & AI/ML",
-   34
+   41
   ],
   [
    "Product & Design",
-   17
+   18
   ],
   [
    "HR & Recruiting",
    14
   ],
   [
-   "QA & Testing",
+   "Finance & Accounting",
    11
   ],
   [
-   "Finance & Accounting",
-   10
+   "QA & Testing",
+   11
   ],
   [
    "DevOps, Cloud & IT",
@@ -137,49 +137,53 @@
   ],
   [
    "Other",
-   5
+   6
   ]
  ],
  "by_city": [
   [
    "Remote",
-   91
+   96
   ],
   [
    "Mumbai",
-   66
+   63
   ],
   [
    "Bengaluru",
-   47
+   42
   ],
   [
    "Delhi",
    37
   ],
   [
-   "Jaipur",
-   31
-  ],
-  [
    "Multiple",
-   29
+   34
   ],
   [
-   "Noida",
-   17
+   "Jaipur",
+   30
   ],
   [
    "Pune",
-   17
+   18
   ],
   [
    "Gurugram",
+   13
+  ],
+  [
+   "Noida",
    12
   ],
   [
+   "Hyderabad",
+   8
+  ],
+  [
    "Ahmedabad",
-   7
+   8
   ],
   [
    "Kolkata",
@@ -196,31 +200,27 @@
   [
    "Bhopal",
    6
-  ],
-  [
-   "Coimbatore",
-   4
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 7,
-  "posts_tagged": 121,
-  "prompt_tokens": 10597,
-  "completion_tokens": 3549,
+  "requests": 2,
+  "posts_tagged": 37,
+  "prompt_tokens": 3172,
+  "completion_tokens": 898,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.007973,
-  "cost_per_1000_posts_usd": 0.0659
+  "cost_usd": 0.00214,
+  "cost_per_1000_posts_usd": 0.0578
  },
  "llm_totals": {
-  "prompt_tokens": 148879,
-  "completion_tokens": 43846,
-  "posts_tagged": 1706,
-  "cost_usd": 0.10299,
-  "cost_per_1000_posts_usd": 0.0604,
+  "prompt_tokens": 152051,
+  "completion_tokens": 44744,
+  "posts_tagged": 1743,
+  "cost_usd": 0.10513,
+  "cost_per_1000_posts_usd": 0.0603,
   "model": "gemini-3.1-flash-lite"
  }
 }
