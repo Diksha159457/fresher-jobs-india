@@ -1,29 +1,29 @@
 {
- "run_at": "2026-12-07T11:57:55+00:00",
+ "run_at": "2026-12-08T13:36:25+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 417,
-  "greenhouse": 9,
-  "lever": 16,
+  "internshala": 422,
+  "greenhouse": 8,
+  "lever": 15,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 417,
+   "posts": 422,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
    "status": "ok"
   },
   "greenhouse": {
-   "posts": 9,
+   "posts": 8,
    "endpoints_ok": 28,
    "endpoints_failed": 0,
    "failed": {},
    "status": "ok"
   },
   "lever": {
-   "posts": 16,
+   "posts": 15,
    "endpoints_ok": 8,
    "endpoints_failed": 1,
    "failed": {
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 442,
-  "dup_same_id": 22,
+  "input": 445,
+  "dup_same_id": 23,
   "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 413,
-  "removed": 29,
+  "output": 415,
+  "removed": 30,
   "examples": {
    "exact_key": [
     {
@@ -55,8 +55,8 @@
      "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
     },
     {
-     "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
-     "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
+     "kept": "Business Development Executive (sales) | Trade Brains | Bangalore (internshala)",
+     "dropped": "Business Development Executive (Stock Market Sales) | Trade Brains | Bangalore (internshala)"
     },
     {
      "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
@@ -84,138 +84,138 @@
    ]
   }
  },
- "live_posts": 413,
- "new_today": 132,
+ "live_posts": 415,
+ "new_today": 164,
  "by_role": [
   [
-   "Sales & Business Development",
-   99
+   "Software Engineering",
+   98
   ],
   [
-   "Software Engineering",
-   87
+   "Sales & Business Development",
+   90
   ],
   [
    "Marketing & Content",
-   72
+   67
   ],
   [
    "Operations & Customer Support",
-   49
+   48
   ],
   [
    "Data Science & AI/ML",
-   40
+   44
   ],
   [
    "HR & Recruiting",
-   14
-  ],
-  [
-   "Product & Design",
-   12
-  ],
-  [
-   "DevOps, Cloud & IT",
-   11
-  ],
-  [
-   "QA & Testing",
-   11
-  ],
-  [
-   "Finance & Accounting",
-   7
-  ],
-  [
-   "Core Engineering",
-   6
+   16
   ],
   [
    "Other",
+   13
+  ],
+  [
+   "Finance & Accounting",
+   12
+  ],
+  [
+   "Product & Design",
+   9
+  ],
+  [
+   "QA & Testing",
+   9
+  ],
+  [
+   "Core Engineering",
    5
+  ],
+  [
+   "DevOps, Cloud & IT",
+   4
   ]
  ],
  "by_city": [
   [
    "Remote",
-   104
-  ],
-  [
-   "Mumbai",
-   58
+   111
   ],
   [
    "Bengaluru",
-   44
+   49
   ],
   [
-   "Multiple",
-   38
+   "Mumbai",
+   48
   ],
   [
    "Jaipur",
-   33
+   29
+  ],
+  [
+   "Multiple",
+   27
   ],
   [
    "Delhi",
-   25
-  ],
-  [
-   "Noida",
-   15
-  ],
-  [
-   "Gurugram",
-   15
+   26
   ],
   [
    "Pune",
-   15
+   19
+  ],
+  [
+   "Noida",
+   17
+  ],
+  [
+   "Gurugram",
+   12
   ],
   [
    "Hyderabad",
-   8
-  ],
-  [
-   "Ahmedabad",
-   6
+   10
   ],
   [
    "Indore",
-   6
+   9
   ],
   [
    "Kolkata",
-   6
+   8
   ],
   [
    "Bhopal",
    6
   ],
   [
+   "Ahmedabad",
+   5
+  ],
+  [
    "Chennai",
-   3
+   4
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 5,
-  "posts_tagged": 86,
-  "prompt_tokens": 7642,
-  "completion_tokens": 2137,
+  "requests": 4,
+  "posts_tagged": 72,
+  "prompt_tokens": 6334,
+  "completion_tokens": 1866,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.005116,
-  "cost_per_1000_posts_usd": 0.0595
+  "cost_usd": 0.004383,
+  "cost_per_1000_posts_usd": 0.0609
  },
  "llm_totals": {
-  "prompt_tokens": 159693,
-  "completion_tokens": 46881,
-  "posts_tagged": 1829,
-  "cost_usd": 0.110246,
+  "prompt_tokens": 166027,
+  "completion_tokens": 48747,
+  "posts_tagged": 1901,
+  "cost_usd": 0.114628,
   "cost_per_1000_posts_usd": 0.0603,
   "model": "gemini-3.1-flash-lite"
  }
