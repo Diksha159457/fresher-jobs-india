@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-08T13:36:25+00:00",
+ "run_at": "2026-12-09T15:21:03+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 422,
+  "internshala": 423,
   "greenhouse": 8,
-  "lever": 15,
+  "lever": 16,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 422,
+   "posts": 423,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
@@ -23,7 +23,7 @@
    "status": "ok"
   },
   "lever": {
-   "posts": 15,
+   "posts": 16,
    "endpoints_ok": 8,
    "endpoints_failed": 1,
    "failed": {
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 445,
-  "dup_same_id": 23,
+  "input": 447,
+  "dup_same_id": 31,
   "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 415,
-  "removed": 30,
+  "output": 409,
+  "removed": 38,
   "examples": {
    "exact_key": [
     {
@@ -55,8 +55,8 @@
      "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
     },
     {
-     "kept": "Business Development Executive (sales) | Trade Brains | Bangalore (internshala)",
-     "dropped": "Business Development Executive (Stock Market Sales) | Trade Brains | Bangalore (internshala)"
+     "kept": "Junior Travel & Tourism Associate | Universal Adventures | Work from home (internshala)",
+     "dropped": "Junior Travel & Tourism Associate | Universal Adventures | Work from home (internshala)"
     },
     {
      "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
@@ -84,78 +84,78 @@
    ]
   }
  },
- "live_posts": 415,
- "new_today": 164,
+ "live_posts": 409,
+ "new_today": 149,
  "by_role": [
   [
    "Software Engineering",
-   98
+   93
   ],
   [
    "Sales & Business Development",
-   90
+   91
   ],
   [
    "Marketing & Content",
-   67
+   69
   ],
   [
    "Operations & Customer Support",
-   48
+   42
   ],
   [
    "Data Science & AI/ML",
-   44
+   40
   ],
   [
    "HR & Recruiting",
+   19
+  ],
+  [
+   "Finance & Accounting",
    16
   ],
   [
    "Other",
-   13
-  ],
-  [
-   "Finance & Accounting",
-   12
+   10
   ],
   [
    "Product & Design",
    9
   ],
   [
+   "DevOps, Cloud & IT",
+   8
+  ],
+  [
    "QA & Testing",
-   9
+   7
   ],
   [
    "Core Engineering",
    5
-  ],
-  [
-   "DevOps, Cloud & IT",
-   4
   ]
  ],
  "by_city": [
   [
    "Remote",
-   111
-  ],
-  [
-   "Bengaluru",
-   49
+   101
   ],
   [
    "Mumbai",
-   48
+   58
   ],
   [
-   "Jaipur",
-   29
+   "Bengaluru",
+   47
   ],
   [
    "Multiple",
-   27
+   30
+  ],
+  [
+   "Jaipur",
+   30
   ],
   [
    "Delhi",
@@ -163,19 +163,19 @@
   ],
   [
    "Pune",
-   19
+   16
   ],
   [
    "Noida",
-   17
+   14
   ],
   [
    "Gurugram",
-   12
+   13
   ],
   [
-   "Hyderabad",
-   10
+   "Bhopal",
+   9
   ],
   [
    "Indore",
@@ -186,11 +186,11 @@
    8
   ],
   [
-   "Bhopal",
-   6
+   "Ahmedabad",
+   5
   ],
   [
-   "Ahmedabad",
+   "Panchkula",
    5
   ],
   [
@@ -200,23 +200,23 @@
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 4,
-  "posts_tagged": 72,
-  "prompt_tokens": 6334,
-  "completion_tokens": 1866,
+  "requests": 7,
+  "posts_tagged": 124,
+  "prompt_tokens": 10843,
+  "completion_tokens": 3029,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.004383,
-  "cost_per_1000_posts_usd": 0.0609
+  "cost_usd": 0.007254,
+  "cost_per_1000_posts_usd": 0.0585
  },
  "llm_totals": {
-  "prompt_tokens": 166027,
-  "completion_tokens": 48747,
-  "posts_tagged": 1901,
-  "cost_usd": 0.114628,
-  "cost_per_1000_posts_usd": 0.0603,
+  "prompt_tokens": 176870,
+  "completion_tokens": 51776,
+  "posts_tagged": 2025,
+  "cost_usd": 0.121882,
+  "cost_per_1000_posts_usd": 0.0602,
   "model": "gemini-3.1-flash-lite"
  }
 }
