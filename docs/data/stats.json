@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-09T15:21:03+00:00",
+ "run_at": "2026-12-10T17:10:24+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 423,
+  "internshala": 424,
   "greenhouse": 8,
-  "lever": 16,
+  "lever": 15,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 423,
+   "posts": 424,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
@@ -23,7 +23,7 @@
    "status": "ok"
   },
   "lever": {
-   "posts": 16,
+   "posts": 15,
    "endpoints_ok": 8,
    "endpoints_failed": 1,
    "failed": {
@@ -43,31 +43,31 @@
  },
  "dedupe": {
   "input": 447,
-  "dup_same_id": 31,
+  "dup_same_id": 30,
   "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 409,
-  "removed": 38,
+  "output": 410,
+  "removed": 37,
   "examples": {
    "exact_key": [
     {
-     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)",
-     "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
+     "kept": "Customer Service Associate | Elevate X Solutions | Faridabad, Gurgaon (internshala)",
+     "dropped": "Customer Service Associate | Elevate X Solutions | Faridabad, Gurgaon (internshala)"
     },
     {
-     "kept": "Junior Travel & Tourism Associate | Universal Adventures | Work from home (internshala)",
-     "dropped": "Junior Travel & Tourism Associate | Universal Adventures | Work from home (internshala)"
+     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)",
+     "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
     },
     {
      "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)"
+     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)"
     },
     {
-     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
+     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
      "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
     },
     {
@@ -84,138 +84,138 @@
    ]
   }
  },
- "live_posts": 409,
- "new_today": 149,
+ "live_posts": 410,
+ "new_today": 109,
  "by_role": [
   [
    "Software Engineering",
-   93
+   95
   ],
   [
    "Sales & Business Development",
-   91
+   85
   ],
   [
    "Marketing & Content",
-   69
+   64
   ],
   [
    "Operations & Customer Support",
-   42
+   46
   ],
   [
    "Data Science & AI/ML",
-   40
+   45
   ],
   [
    "HR & Recruiting",
-   19
-  ],
-  [
-   "Finance & Accounting",
-   16
+   18
   ],
   [
    "Other",
+   16
+  ],
+  [
+   "Finance & Accounting",
+   14
+  ],
+  [
+   "DevOps, Cloud & IT",
    10
   ],
   [
    "Product & Design",
-   9
-  ],
-  [
-   "DevOps, Cloud & IT",
-   8
-  ],
-  [
-   "QA & Testing",
    7
   ],
   [
+   "QA & Testing",
+   6
+  ],
+  [
    "Core Engineering",
-   5
+   4
   ]
  ],
  "by_city": [
   [
    "Remote",
-   101
+   104
   ],
   [
    "Mumbai",
-   58
+   60
   ],
   [
    "Bengaluru",
-   47
+   42
   ],
   [
    "Multiple",
-   30
+   32
   ],
   [
    "Jaipur",
-   30
+   28
   ],
   [
    "Delhi",
-   26
+   24
   ],
   [
    "Pune",
-   16
+   14
   ],
   [
    "Noida",
-   14
+   13
   ],
   [
    "Gurugram",
    13
   ],
   [
+   "Kolkata",
+   10
+  ],
+  [
+   "Indore",
+   10
+  ],
+  [
    "Bhopal",
    9
   ],
   [
-   "Indore",
-   9
-  ],
-  [
-   "Kolkata",
-   8
-  ],
-  [
    "Ahmedabad",
-   5
+   6
   ],
   [
    "Panchkula",
-   5
+   4
   ],
   [
-   "Chennai",
-   4
+   "Vadodara",
+   3
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 7,
-  "posts_tagged": 124,
-  "prompt_tokens": 10843,
-  "completion_tokens": 3029,
+  "requests": 1,
+  "posts_tagged": 20,
+  "prompt_tokens": 1787,
+  "completion_tokens": 484,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.007254,
-  "cost_per_1000_posts_usd": 0.0585
+  "cost_usd": 0.001173,
+  "cost_per_1000_posts_usd": 0.0586
  },
  "llm_totals": {
-  "prompt_tokens": 176870,
-  "completion_tokens": 51776,
-  "posts_tagged": 2025,
-  "cost_usd": 0.121882,
+  "prompt_tokens": 178657,
+  "completion_tokens": 52260,
+  "posts_tagged": 2045,
+  "cost_usd": 0.123055,
   "cost_per_1000_posts_usd": 0.0602,
   "model": "gemini-3.1-flash-lite"
  }
