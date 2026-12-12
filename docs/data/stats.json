@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-11T18:34:55+00:00",
+ "run_at": "2026-12-12T17:13:52+00:00",
  "first_run": false,
  "raw_by_source": {
   "internshala": 422,
@@ -43,11 +43,11 @@
  },
  "dedupe": {
   "input": 446,
-  "dup_same_id": 26,
+  "dup_same_id": 28,
   "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 413,
-  "removed": 33,
+  "output": 411,
+  "removed": 35,
   "examples": {
    "exact_key": [
     {
@@ -84,48 +84,48 @@
    ]
   }
  },
- "live_posts": 413,
- "new_today": 128,
+ "live_posts": 411,
+ "new_today": 53,
  "by_role": [
   [
    "Sales & Business Development",
-   101
+   99
   ],
   [
    "Software Engineering",
-   90
+   89
   ],
   [
    "Marketing & Content",
-   58
-  ],
-  [
-   "Data Science & AI/ML",
-   50
+   61
   ],
   [
    "Operations & Customer Support",
    48
   ],
   [
-   "HR & Recruiting",
-   15
+   "Data Science & AI/ML",
+   47
   ],
   [
-   "Finance & Accounting",
-   11
+   "HR & Recruiting",
+   14
   ],
   [
    "DevOps, Cloud & IT",
    11
   ],
   [
-   "Core Engineering",
-   9
+   "Finance & Accounting",
+   11
   ],
   [
    "Product & Design",
-   8
+   9
+  ],
+  [
+   "Core Engineering",
+   9
   ],
   [
    "QA & Testing",
@@ -133,49 +133,49 @@
   ],
   [
    "Other",
-   5
+   6
   ]
  ],
  "by_city": [
   [
    "Remote",
-   115
+   112
   ],
   [
    "Mumbai",
-   58
-  ],
-  [
-   "Bengaluru",
-   40
+   64
   ],
   [
    "Multiple",
-   31
+   37
   ],
   [
-   "Jaipur",
-   28
+   "Bengaluru",
+   37
   ],
   [
    "Delhi",
-   23
+   30
   ],
   [
-   "Noida",
-   15
+   "Jaipur",
+   25
   ],
   [
    "Pune",
-   15
+   14
+  ],
+  [
+   "Noida",
+   11
   ],
   [
    "Kolkata",
-   13
+   10
   ],
   [
    "Gurugram",
-   12
+   10
   ],
   [
    "Indore",
@@ -183,40 +183,40 @@
   ],
   [
    "Ahmedabad",
-   7
-  ],
-  [
-   "Bhopal",
-   7
-  ],
-  [
-   "Vadodara",
-   3
+   5
   ],
   [
    "Chennai",
+   4
+  ],
+  [
+   "Vadodara",
+   4
+  ],
+  [
+   "Mohali",
    3
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 6,
-  "posts_tagged": 104,
-  "prompt_tokens": 9176,
-  "completion_tokens": 2766,
+  "requests": 2,
+  "posts_tagged": 40,
+  "prompt_tokens": 3405,
+  "completion_tokens": 951,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.006443,
-  "cost_per_1000_posts_usd": 0.062
+  "cost_usd": 0.002278,
+  "cost_per_1000_posts_usd": 0.0569
  },
  "llm_totals": {
-  "prompt_tokens": 187833,
-  "completion_tokens": 55026,
-  "posts_tagged": 2149,
-  "cost_usd": 0.129498,
-  "cost_per_1000_posts_usd": 0.0603,
+  "prompt_tokens": 191238,
+  "completion_tokens": 55977,
+  "posts_tagged": 2189,
+  "cost_usd": 0.131776,
+  "cost_per_1000_posts_usd": 0.0602,
   "model": "gemini-3.1-flash-lite"
  }
 }
