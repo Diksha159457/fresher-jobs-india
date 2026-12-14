@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-13T16:31:47+00:00",
+ "run_at": "2026-12-14T17:53:55+00:00",
  "first_run": false,
  "raw_by_source": {
   "internshala": 423,
@@ -43,11 +43,11 @@
  },
  "dedupe": {
   "input": 447,
-  "dup_same_id": 26,
-  "dup_exact_key": 6,
+  "dup_same_id": 28,
+  "dup_exact_key": 7,
   "dup_fuzzy": 1,
-  "output": 414,
-  "removed": 33,
+  "output": 411,
+  "removed": 36,
   "examples": {
    "exact_key": [
     {
@@ -55,19 +55,23 @@
      "dropped": "Customer Service Associate | Elevate X Solutions | Faridabad, Gurgaon (internshala)"
     },
     {
-     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)",
-     "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
-    },
-    {
      "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)"
+     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)",
+     "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
     },
     {
-     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
+     "kept": "Course Developer (AI For Cybersecurity) | SelfCode Academy | Work from home (internshala)",
+     "dropped": "Course Developer(SOC Analyst Level 1&2 Masterclass) | SelfCode Academy | Work from home (internshala)"
+    },
+    {
+     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)"
+    },
+    {
+     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
      "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
     },
     {
@@ -84,39 +88,43 @@
    ]
   }
  },
- "live_posts": 414,
- "new_today": 69,
+ "live_posts": 411,
+ "new_today": 127,
  "by_role": [
   [
    "Sales & Business Development",
-   102
+   93
   ],
   [
    "Software Engineering",
-   90
+   88
   ],
   [
    "Marketing & Content",
-   57
+   60
   ],
   [
    "Operations & Customer Support",
-   48
+   52
   ],
   [
    "Data Science & AI/ML",
-   45
+   39
+  ],
+  [
+   "DevOps, Cloud & IT",
+   17
   ],
   [
    "HR & Recruiting",
    16
   ],
   [
-   "Finance & Accounting",
+   "Other",
    13
   ],
   [
-   "DevOps, Cloud & IT",
+   "Finance & Accounting",
    11
   ],
   [
@@ -124,16 +132,12 @@
    10
   ],
   [
-   "Core Engineering",
-   8
-  ],
-  [
-   "Other",
-   7
-  ],
-  [
    "QA & Testing",
    7
+  ],
+  [
+   "Core Engineering",
+   5
   ]
  ],
  "by_city": [
@@ -143,79 +147,79 @@
   ],
   [
    "Mumbai",
-   60
+   52
   ],
   [
    "Bengaluru",
-   39
+   48
   ],
   [
    "Multiple",
-   36
-  ],
-  [
-   "Delhi",
-   21
+   37
   ],
   [
    "Jaipur",
-   21
+   24
   ],
   [
-   "Pune",
-   12
+   "Delhi",
+   15
   ],
   [
-   "Indore",
-   12
-  ],
-  [
-   "Noida",
-   11
-  ],
-  [
-   "Gurugram",
-   11
+   "Hyderabad",
+   13
   ],
   [
    "Kolkata",
+   11
+  ],
+  [
+   "Noida",
+   10
+  ],
+  [
+   "Pune",
+   10
+  ],
+  [
+   "Gurugram",
    9
+  ],
+  [
+   "Indore",
+   8
+  ],
+  [
+   "Chennai",
+   7
   ],
   [
    "Ahmedabad",
    6
   ],
   [
-   "Hyderabad",
-   4
-  ],
-  [
-   "Vadodara",
-   4
-  ],
-  [
-   "Chennai",
+   "Mohali",
    3
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 3,
-  "posts_tagged": 55,
-  "prompt_tokens": 4979,
-  "completion_tokens": 1470,
+  "requests": 4,
+  "posts_tagged": 77,
+  "prompt_tokens": 6734,
+  "completion_tokens": 2031,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.00345,
-  "cost_per_1000_posts_usd": 0.0627
+  "cost_usd": 0.00473,
+  "cost_per_1000_posts_usd": 0.0614
  },
  "llm_totals": {
-  "prompt_tokens": 196217,
-  "completion_tokens": 57447,
-  "posts_tagged": 2244,
-  "cost_usd": 0.135226,
+  "prompt_tokens": 202951,
+  "completion_tokens": 59478,
+  "posts_tagged": 2321,
+  "cost_usd": 0.139956,
   "cost_per_1000_posts_usd": 0.0603,
   "model": "gemini-3.1-flash-lite"
  }
