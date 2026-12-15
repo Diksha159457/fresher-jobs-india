@@ -1,22 +1,22 @@
 {
- "run_at": "2026-12-14T17:53:55+00:00",
+ "run_at": "2026-12-15T22:00:20+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 423,
-  "greenhouse": 8,
+  "internshala": 422,
+  "greenhouse": 7,
   "lever": 16,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 423,
+   "posts": 422,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
    "status": "ok"
   },
   "greenhouse": {
-   "posts": 8,
+   "posts": 7,
    "endpoints_ok": 28,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 447,
-  "dup_same_id": 28,
-  "dup_exact_key": 7,
+  "input": 445,
+  "dup_same_id": 32,
+  "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 411,
-  "removed": 36,
+  "output": 406,
+  "removed": 39,
   "examples": {
    "exact_key": [
     {
@@ -59,12 +59,8 @@
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)",
-     "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
-    },
-    {
-     "kept": "Course Developer (AI For Cybersecurity) | SelfCode Academy | Work from home (internshala)",
-     "dropped": "Course Developer(SOC Analyst Level 1&2 Masterclass) | SelfCode Academy | Work from home (internshala)"
+     "kept": "Course Developer(SOC Analyst Level 1&2 Masterclass) | SelfCode Academy | Work from home (internshala)",
+     "dropped": "Course Developer (AI For Cybersecurity) | SelfCode Academy | Work from home (internshala)"
     },
     {
      "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
@@ -88,97 +84,97 @@
    ]
   }
  },
- "live_posts": 411,
- "new_today": 127,
+ "live_posts": 406,
+ "new_today": 115,
  "by_role": [
   [
    "Sales & Business Development",
-   93
+   95
   ],
   [
    "Software Engineering",
-   88
+   90
   ],
   [
    "Marketing & Content",
-   60
+   55
   ],
   [
    "Operations & Customer Support",
-   52
+   53
   ],
   [
    "Data Science & AI/ML",
-   39
-  ],
-  [
-   "DevOps, Cloud & IT",
-   17
+   41
   ],
   [
    "HR & Recruiting",
-   16
+   18
   ],
   [
    "Other",
    13
   ],
   [
-   "Finance & Accounting",
-   11
+   "DevOps, Cloud & IT",
+   13
   ],
   [
    "Product & Design",
-   10
+   11
+  ],
+  [
+   "Finance & Accounting",
+   8
   ],
   [
    "QA & Testing",
-   7
+   6
   ],
   [
    "Core Engineering",
-   5
+   3
   ]
  ],
  "by_city": [
   [
    "Remote",
-   127
+   106
   ],
   [
    "Mumbai",
-   52
+   53
   ],
   [
    "Bengaluru",
-   48
+   51
   ],
   [
    "Multiple",
-   37
+   36
   ],
   [
    "Jaipur",
-   24
+   25
   ],
   [
    "Delhi",
-   15
-  ],
-  [
-   "Hyderabad",
-   13
+   21
   ],
   [
    "Kolkata",
-   11
+   12
   ],
   [
    "Noida",
-   10
+   12
   ],
   [
-   "Pune",
+   "Hyderabad",
+   11
+  ],
+  [
+   "Chennai",
    10
   ],
   [
@@ -187,40 +183,40 @@
   ],
   [
    "Indore",
+   9
+  ],
+  [
+   "Pune",
    8
   ],
   [
-   "Chennai",
-   7
-  ],
-  [
    "Ahmedabad",
-   6
+   5
   ],
   [
-   "Mohali",
+   "Gwalior",
    3
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
   "requests": 4,
-  "posts_tagged": 77,
-  "prompt_tokens": 6734,
-  "completion_tokens": 2031,
+  "posts_tagged": 80,
+  "prompt_tokens": 7037,
+  "completion_tokens": 1946,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.00473,
-  "cost_per_1000_posts_usd": 0.0614
+  "cost_usd": 0.004678,
+  "cost_per_1000_posts_usd": 0.0585
  },
  "llm_totals": {
-  "prompt_tokens": 202951,
-  "completion_tokens": 59478,
-  "posts_tagged": 2321,
-  "cost_usd": 0.139956,
-  "cost_per_1000_posts_usd": 0.0603,
+  "prompt_tokens": 209988,
+  "completion_tokens": 61424,
+  "posts_tagged": 2401,
+  "cost_usd": 0.144634,
+  "cost_per_1000_posts_usd": 0.0602,
   "model": "gemini-3.1-flash-lite"
  }
 }
