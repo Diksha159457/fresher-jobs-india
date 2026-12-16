@@ -1,22 +1,22 @@
 {
- "run_at": "2026-12-15T22:00:20+00:00",
+ "run_at": "2026-12-16T13:41:23+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 422,
-  "greenhouse": 7,
+  "internshala": 424,
+  "greenhouse": 6,
   "lever": 16,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 422,
+   "posts": 424,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
    "status": "ok"
   },
   "greenhouse": {
-   "posts": 7,
+   "posts": 6,
    "endpoints_ok": 28,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 445,
-  "dup_same_id": 32,
-  "dup_exact_key": 6,
+  "input": 446,
+  "dup_same_id": 26,
+  "dup_exact_key": 5,
   "dup_fuzzy": 1,
-  "output": 406,
-  "removed": 39,
+  "output": 414,
+  "removed": 32,
   "examples": {
    "exact_key": [
     {
@@ -63,29 +63,25 @@
      "dropped": "Course Developer (AI For Cybersecurity) | SelfCode Academy | Work from home (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)"
+     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
+     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
      "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
-    },
-    {
-     "kept": "Talent Acquisition Internship | Paytm | Gurugram, Haryana (lever)",
-     "dropped": "Talent Acquisition Intern | Paytm | Gurugram, Haryana (lever)"
     }
    ],
    "fuzzy": [
     {
      "kept": "Intern - Talent Acquisition | Paytm | Gurugram, Haryana, Noida, Uttar Pradesh (lever)",
-     "dropped": "Talent Acquisition Internship | Paytm | Gurugram, Haryana (lever)",
+     "dropped": "Talent Acquisition Intern | Paytm | Gurugram, Haryana (lever)",
      "similarity": 100.0
     }
    ]
   }
  },
- "live_posts": 406,
- "new_today": 115,
+ "live_posts": 414,
+ "new_today": 125,
  "by_role": [
   [
    "Sales & Business Development",
@@ -93,129 +89,129 @@
   ],
   [
    "Software Engineering",
-   90
+   87
   ],
   [
    "Marketing & Content",
-   55
+   65
   ],
   [
    "Operations & Customer Support",
-   53
+   48
   ],
   [
    "Data Science & AI/ML",
-   41
+   45
   ],
   [
    "HR & Recruiting",
-   18
-  ],
-  [
-   "Other",
-   13
-  ],
-  [
-   "DevOps, Cloud & IT",
-   13
+   15
   ],
   [
    "Product & Design",
+   14
+  ],
+  [
+   "DevOps, Cloud & IT",
+   14
+  ],
+  [
+   "Other",
    11
   ],
   [
    "Finance & Accounting",
-   8
+   9
   ],
   [
    "QA & Testing",
-   6
+   7
   ],
   [
    "Core Engineering",
-   3
+   4
   ]
  ],
  "by_city": [
   [
    "Remote",
-   106
+   122
   ],
   [
    "Mumbai",
-   53
-  ],
-  [
-   "Bengaluru",
    51
   ],
   [
-   "Multiple",
-   36
+   "Bengaluru",
+   46
   ],
   [
-   "Jaipur",
-   25
+   "Multiple",
+   34
   ],
   [
    "Delhi",
-   21
+   26
   ],
   [
-   "Kolkata",
-   12
+   "Jaipur",
+   24
   ],
   [
    "Noida",
+   13
+  ],
+  [
+   "Kolkata",
+   13
+  ],
+  [
+   "Pune",
    12
   ],
   [
    "Hyderabad",
-   11
-  ],
-  [
-   "Chennai",
    10
-  ],
-  [
-   "Gurugram",
-   9
   ],
   [
    "Indore",
    9
   ],
   [
-   "Pune",
-   8
+   "Chennai",
+   7
   ],
   [
-   "Ahmedabad",
+   "Gurugram",
    5
   ],
   [
-   "Gwalior",
-   3
+   "Vadodara",
+   4
+  ],
+  [
+   "Ahmedabad",
+   4
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 4,
-  "posts_tagged": 80,
-  "prompt_tokens": 7037,
-  "completion_tokens": 1946,
+  "requests": 5,
+  "posts_tagged": 94,
+  "prompt_tokens": 8421,
+  "completion_tokens": 2266,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.004678,
-  "cost_per_1000_posts_usd": 0.0585
+  "cost_usd": 0.005504,
+  "cost_per_1000_posts_usd": 0.0586
  },
  "llm_totals": {
-  "prompt_tokens": 209988,
-  "completion_tokens": 61424,
-  "posts_tagged": 2401,
-  "cost_usd": 0.144634,
+  "prompt_tokens": 218409,
+  "completion_tokens": 63690,
+  "posts_tagged": 2495,
+  "cost_usd": 0.150138,
   "cost_per_1000_posts_usd": 0.0602,
   "model": "gemini-3.1-flash-lite"
  }
