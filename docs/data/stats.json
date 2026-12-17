@@ -1,22 +1,22 @@
 {
- "run_at": "2026-12-16T13:41:23+00:00",
+ "run_at": "2026-12-17T08:46:05+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 424,
-  "greenhouse": 6,
+  "internshala": 420,
+  "greenhouse": 5,
   "lever": 16,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 424,
+   "posts": 420,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
    "status": "ok"
   },
   "greenhouse": {
-   "posts": 6,
+   "posts": 5,
    "endpoints_ok": 28,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 446,
+  "input": 441,
   "dup_same_id": 26,
-  "dup_exact_key": 5,
+  "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 414,
-  "removed": 32,
+  "output": 408,
+  "removed": 33,
   "examples": {
    "exact_key": [
     {
@@ -69,6 +69,10 @@
     {
      "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
      "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
+    },
+    {
+     "kept": "Business Development (Sales) | Banter Marketo | Delhi (internshala)",
+     "dropped": "Business Development (Sales) | Banter Marketo | Delhi, Pitampura, Rohini, Netaji Subhash Place (internshala)"
     }
    ],
    "fuzzy": [
@@ -80,139 +84,139 @@
    ]
   }
  },
- "live_posts": 414,
- "new_today": 125,
+ "live_posts": 408,
+ "new_today": 78,
  "by_role": [
   [
    "Sales & Business Development",
-   95
+   93
   ],
   [
    "Software Engineering",
-   87
+   82
   ],
   [
    "Marketing & Content",
-   65
+   61
   ],
   [
    "Operations & Customer Support",
-   48
+   49
   ],
   [
    "Data Science & AI/ML",
-   45
+   46
   ],
   [
    "HR & Recruiting",
-   15
-  ],
-  [
-   "Product & Design",
-   14
+   16
   ],
   [
    "DevOps, Cloud & IT",
    14
   ],
   [
-   "Other",
-   11
+   "Product & Design",
+   14
   ],
   [
    "Finance & Accounting",
-   9
+   11
   ],
   [
    "QA & Testing",
-   7
+   9
+  ],
+  [
+   "Other",
+   8
   ],
   [
    "Core Engineering",
-   4
+   5
   ]
  ],
  "by_city": [
   [
    "Remote",
-   122
+   120
   ],
   [
    "Mumbai",
-   51
+   49
   ],
   [
    "Bengaluru",
-   46
-  ],
-  [
-   "Multiple",
-   34
+   44
   ],
   [
    "Delhi",
-   26
+   31
+  ],
+  [
+   "Multiple",
+   29
   ],
   [
    "Jaipur",
-   24
+   27
   ],
   [
    "Noida",
-   13
+   15
   ],
   [
    "Kolkata",
-   13
+   12
   ],
   [
    "Pune",
-   12
+   11
   ],
   [
    "Hyderabad",
    10
   ],
   [
-   "Indore",
-   9
+   "Gurugram",
+   8
   ],
   [
    "Chennai",
    7
   ],
   [
-   "Gurugram",
-   5
-  ],
-  [
-   "Vadodara",
-   4
+   "Indore",
+   7
   ],
   [
    "Ahmedabad",
    4
+  ],
+  [
+   "Thane",
+   3
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 5,
-  "posts_tagged": 94,
-  "prompt_tokens": 8421,
-  "completion_tokens": 2266,
+  "requests": 3,
+  "posts_tagged": 51,
+  "prompt_tokens": 4663,
+  "completion_tokens": 1537,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.005504,
-  "cost_per_1000_posts_usd": 0.0586
+  "cost_usd": 0.003471,
+  "cost_per_1000_posts_usd": 0.0681
  },
  "llm_totals": {
-  "prompt_tokens": 218409,
-  "completion_tokens": 63690,
-  "posts_tagged": 2495,
-  "cost_usd": 0.150138,
-  "cost_per_1000_posts_usd": 0.0602,
+  "prompt_tokens": 223072,
+  "completion_tokens": 65227,
+  "posts_tagged": 2546,
+  "cost_usd": 0.153609,
+  "cost_per_1000_posts_usd": 0.0603,
   "model": "gemini-3.1-flash-lite"
  }
 }
