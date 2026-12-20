@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-19T08:23:53+00:00",
+ "run_at": "2026-12-20T08:39:20+00:00",
  "first_run": false,
  "raw_by_source": {
   "internshala": 422,
@@ -43,11 +43,11 @@
  },
  "dedupe": {
   "input": 445,
-  "dup_same_id": 28,
-  "dup_exact_key": 6,
+  "dup_same_id": 23,
+  "dup_exact_key": 7,
   "dup_fuzzy": 1,
-  "output": 410,
-  "removed": 35,
+  "output": 414,
+  "removed": 31,
   "examples": {
    "exact_key": [
     {
@@ -63,11 +63,15 @@
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)"
+     "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
+     "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
+     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)"
+    },
+    {
+     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
      "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
     },
     {
@@ -84,24 +88,24 @@
    ]
   }
  },
- "live_posts": 410,
- "new_today": 96,
+ "live_posts": 414,
+ "new_today": 43,
  "by_role": [
   [
    "Sales & Business Development",
-   87
+   95
   ],
   [
    "Software Engineering",
-   85
-  ],
-  [
-   "Marketing & Content",
-   60
+   84
   ],
   [
    "Operations & Customer Support",
-   52
+   55
+  ],
+  [
+   "Marketing & Content",
+   51
   ],
   [
    "Data Science & AI/ML",
@@ -109,22 +113,22 @@
   ],
   [
    "HR & Recruiting",
-   17
+   20
   ],
   [
    "DevOps, Cloud & IT",
-   17
+   15
   ],
   [
    "Finance & Accounting",
+   13
+  ],
+  [
+   "Core Engineering",
    12
   ],
   [
    "Product & Design",
-   12
-  ],
-  [
-   "Core Engineering",
    11
   ],
   [
@@ -133,13 +137,13 @@
   ],
   [
    "Other",
-   4
+   5
   ]
  ],
  "by_city": [
   [
    "Remote",
-   121
+   119
   ],
   [
    "Mumbai",
@@ -147,35 +151,35 @@
   ],
   [
    "Multiple",
-   44
+   45
   ],
   [
    "Bengaluru",
-   33
+   35
   ],
   [
    "Jaipur",
-   28
+   24
   ],
   [
    "Delhi",
    23
   ],
   [
-   "Noida",
-   14
+   "Hyderabad",
+   13
   ],
   [
-   "Gurugram",
-   10
+   "Noida",
+   13
   ],
   [
    "Kolkata",
-   10
+   12
   ],
   [
-   "Hyderabad",
-   9
+   "Gurugram",
+   11
   ],
   [
    "Pune",
@@ -183,15 +187,15 @@
   ],
   [
    "Ahmedabad",
-   7
-  ],
-  [
-   "Chennai",
-   7
+   8
   ],
   [
    "Indore",
-   7
+   8
+  ],
+  [
+   "Chennai",
+   5
   ],
   [
    "Vadodara",
@@ -200,22 +204,22 @@
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 4,
-  "posts_tagged": 61,
-  "prompt_tokens": 5535,
-  "completion_tokens": 1712,
+  "requests": 2,
+  "posts_tagged": 25,
+  "prompt_tokens": 2341,
+  "completion_tokens": 658,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.003952,
-  "cost_per_1000_posts_usd": 0.0648
+  "cost_usd": 0.001572,
+  "cost_per_1000_posts_usd": 0.0629
  },
  "llm_totals": {
-  "prompt_tokens": 236471,
-  "completion_tokens": 69161,
-  "posts_tagged": 2696,
-  "cost_usd": 0.16286,
+  "prompt_tokens": 238812,
+  "completion_tokens": 69819,
+  "posts_tagged": 2721,
+  "cost_usd": 0.164432,
   "cost_per_1000_posts_usd": 0.0604,
   "model": "gemini-3.1-flash-lite"
  }
