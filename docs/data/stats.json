@@ -1,22 +1,22 @@
 {
- "run_at": "2026-12-20T08:39:20+00:00",
+ "run_at": "2026-12-21T09:29:04+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 422,
-  "greenhouse": 6,
+  "internshala": 419,
+  "greenhouse": 5,
   "lever": 17,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 422,
+   "posts": 419,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
    "status": "ok"
   },
   "greenhouse": {
-   "posts": 6,
+   "posts": 5,
    "endpoints_ok": 28,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,14 +42,30 @@
   }
  },
  "dedupe": {
-  "input": 445,
-  "dup_same_id": 23,
-  "dup_exact_key": 7,
+  "input": 441,
+  "dup_same_id": 24,
+  "dup_exact_key": 10,
   "dup_fuzzy": 1,
-  "output": 414,
-  "removed": 31,
+  "output": 406,
+  "removed": 35,
   "examples": {
    "exact_key": [
+    {
+     "kept": "Data Analyst (Odia/Oriya Speaker) | Peroptyx (Castlebar, Ireland) | Work from home (internshala)",
+     "dropped": "Data Analyst (Kannada Speaker) | Peroptyx (Castlebar, Ireland) | Work from home (internshala)"
+    },
+    {
+     "kept": "Data Analyst (Odia/Oriya Speaker) | Peroptyx (Castlebar, Ireland) | Work from home (internshala)",
+     "dropped": "Data Analyst (Bengali Speaker) | Peroptyx (Castlebar, Ireland) | Work from home (internshala)"
+    },
+    {
+     "kept": "Data Analyst (Odia/Oriya Speaker) | Peroptyx (Castlebar, Ireland) | Work from home (internshala)",
+     "dropped": "Data Analyst (Punjabi Speaker) | Peroptyx (Castlebar, Ireland) | Work from home (internshala)"
+    },
+    {
+     "kept": "Data Analyst (Odia/Oriya Speaker) | Peroptyx (Castlebar, Ireland) | Work from home (internshala)",
+     "dropped": "Data Analyst (Marathi Speaker) | Peroptyx (Castlebar, Ireland) | Work from home (internshala)"
+    },
     {
      "kept": "Customer Service Associate | Elevate X Solutions | Faridabad, Gurgaon (internshala)",
      "dropped": "Customer Service Associate | Elevate X Solutions | Faridabad, Gurgaon (internshala)"
@@ -65,18 +81,6 @@
     {
      "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
-    },
-    {
-     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)"
-    },
-    {
-     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
-    },
-    {
-     "kept": "Marketing & Exhibition | Heterize Infotech Private Limited | Bangalore (internshala)",
-     "dropped": "Marketing & Exhibition | Heterize Infotech Private Limited | Bangalore (internshala)"
     }
    ],
    "fuzzy": [
@@ -88,44 +92,44 @@
    ]
   }
  },
- "live_posts": 414,
- "new_today": 43,
+ "live_posts": 406,
+ "new_today": 100,
  "by_role": [
   [
    "Sales & Business Development",
-   95
+   89
   ],
   [
    "Software Engineering",
-   84
+   87
   ],
   [
    "Operations & Customer Support",
-   55
+   52
   ],
   [
    "Marketing & Content",
-   51
+   49
   ],
   [
    "Data Science & AI/ML",
-   45
+   47
   ],
   [
    "HR & Recruiting",
    20
   ],
   [
-   "DevOps, Cloud & IT",
-   15
-  ],
-  [
    "Finance & Accounting",
-   13
+   16
   ],
   [
    "Core Engineering",
    12
+  ],
+  [
+   "DevOps, Cloud & IT",
+   11
   ],
   [
    "Product & Design",
@@ -133,7 +137,7 @@
   ],
   [
    "QA & Testing",
-   8
+   7
   ],
   [
    "Other",
@@ -143,83 +147,83 @@
  "by_city": [
   [
    "Remote",
-   119
+   136
   ],
   [
    "Mumbai",
-   50
+   48
   ],
   [
    "Multiple",
-   45
+   43
   ],
   [
    "Bengaluru",
-   35
+   30
   ],
   [
    "Jaipur",
-   24
+   21
   ],
   [
    "Delhi",
-   23
-  ],
-  [
-   "Hyderabad",
-   13
-  ],
-  [
-   "Noida",
-   13
-  ],
-  [
-   "Kolkata",
-   12
-  ],
-  [
-   "Gurugram",
-   11
+   15
   ],
   [
    "Pune",
-   9
+   12
   ],
   [
-   "Ahmedabad",
-   8
+   "Hyderabad",
+   11
+  ],
+  [
+   "Noida",
+   9
   ],
   [
    "Indore",
    8
   ],
   [
+   "Kolkata",
+   8
+  ],
+  [
+   "Gurugram",
+   7
+  ],
+  [
+   "Ahmedabad",
+   7
+  ],
+  [
    "Chennai",
-   5
+   6
   ],
   [
    "Vadodara",
-   4
+   5
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 2,
-  "posts_tagged": 25,
-  "prompt_tokens": 2341,
-  "completion_tokens": 658,
+  "requests": 4,
+  "posts_tagged": 61,
+  "prompt_tokens": 5578,
+  "completion_tokens": 1473,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.001572,
-  "cost_per_1000_posts_usd": 0.0629
+  "cost_usd": 0.003604,
+  "cost_per_1000_posts_usd": 0.0591
  },
  "llm_totals": {
-  "prompt_tokens": 238812,
-  "completion_tokens": 69819,
-  "posts_tagged": 2721,
-  "cost_usd": 0.164432,
+  "prompt_tokens": 244390,
+  "completion_tokens": 71292,
+  "posts_tagged": 2782,
+  "cost_usd": 0.168036,
   "cost_per_1000_posts_usd": 0.0604,
   "model": "gemini-3.1-flash-lite"
  }
