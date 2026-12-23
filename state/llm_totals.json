@@ -1,8 +1,8 @@
 {
- "prompt_tokens": 254010,
- "completion_tokens": 73965,
- "posts_tagged": 2890,
- "cost_usd": 0.17445,
- "cost_per_1000_posts_usd": 0.0604,
+ "prompt_tokens": 260668,
+ "completion_tokens": 76145,
+ "posts_tagged": 2966,
+ "cost_usd": 0.179385,
+ "cost_per_1000_posts_usd": 0.0605,
  "model": "gemini-3.1-flash-lite"
 }

@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-22T09:25:41+00:00",
+ "run_at": "2026-12-23T09:00:12+00:00",
  "first_run": false,
  "raw_by_source": {
   "internshala": 424,
@@ -43,11 +43,11 @@
  },
  "dedupe": {
   "input": 445,
-  "dup_same_id": 27,
+  "dup_same_id": 29,
   "dup_exact_key": 7,
   "dup_fuzzy": 1,
-  "output": 410,
-  "removed": 35,
+  "output": 408,
+  "removed": 37,
   "examples": {
    "exact_key": [
     {
@@ -67,8 +67,8 @@
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
-     "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
+     "kept": "Course Developer (My SQL & SQL) | SelfCode Academy | Work from home (internshala)",
+     "dropped": "Course Developer(Microsoft Azure) | SelfCode Academy | Work from home (internshala)"
     },
     {
      "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
@@ -88,20 +88,20 @@
    ]
   }
  },
- "live_posts": 410,
- "new_today": 155,
+ "live_posts": 408,
+ "new_today": 103,
  "by_role": [
   [
    "Sales & Business Development",
-   92
+   93
   ],
   [
    "Software Engineering",
-   87
+   83
   ],
   [
    "Marketing & Content",
-   55
+   62
   ],
   [
    "Operations & Customer Support",
@@ -109,15 +109,11 @@
   ],
   [
    "Data Science & AI/ML",
-   46
+   42
   ],
   [
    "HR & Recruiting",
-   17
-  ],
-  [
-   "DevOps, Cloud & IT",
-   14
+   18
   ],
   [
    "Finance & Accounting",
@@ -133,94 +129,98 @@
   ],
   [
    "QA & Testing",
+   10
+  ],
+  [
+   "DevOps, Cloud & IT",
    9
   ],
   [
    "Other",
-   2
+   3
   ]
  ],
  "by_city": [
   [
    "Remote",
-   131
+   119
   ],
   [
    "Mumbai",
-   63
+   67
   ],
   [
    "Multiple",
-   38
+   44
   ],
   [
    "Bengaluru",
-   32
+   30
   ],
   [
    "Jaipur",
    17
   ],
   [
-   "Hyderabad",
-   17
-  ],
-  [
    "Delhi",
-   16
-  ],
-  [
-   "Noida",
-   11
+   13
   ],
   [
    "Pune",
-   10
+   12
   ],
   [
    "Ahmedabad",
+   11
+  ],
+  [
+   "Hyderabad",
+   11
+  ],
+  [
+   "Indore",
    9
   ],
   [
    "Chennai",
+   9
+  ],
+  [
+   "Noida",
+   9
+  ],
+  [
+   "Kolkata",
    8
   ],
   [
    "Gurugram",
-   8
-  ],
-  [
-   "Indore",
-   8
-  ],
-  [
-   "Kolkata",
-   5
+   6
   ],
   [
    "Lucknow",
-   4
+   5
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 6,
-  "posts_tagged": 108,
-  "prompt_tokens": 9620,
-  "completion_tokens": 2673,
+  "requests": 4,
+  "posts_tagged": 76,
+  "prompt_tokens": 6658,
+  "completion_tokens": 2180,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.006415,
-  "cost_per_1000_posts_usd": 0.0594
+  "cost_usd": 0.004934,
+  "cost_per_1000_posts_usd": 0.0649
  },
  "llm_totals": {
-  "prompt_tokens": 254010,
-  "completion_tokens": 73965,
-  "posts_tagged": 2890,
-  "cost_usd": 0.17445,
-  "cost_per_1000_posts_usd": 0.0604,
+  "prompt_tokens": 260668,
+  "completion_tokens": 76145,
+  "posts_tagged": 2966,
+  "cost_usd": 0.179385,
+  "cost_per_1000_posts_usd": 0.0605,
   "model": "gemini-3.1-flash-lite"
  }
 }
