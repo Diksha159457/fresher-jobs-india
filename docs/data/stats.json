@@ -1,22 +1,22 @@
 {
- "run_at": "2026-12-23T09:00:12+00:00",
+ "run_at": "2026-12-24T09:12:18+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 424,
-  "greenhouse": 5,
+  "internshala": 421,
+  "greenhouse": 6,
   "lever": 16,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 424,
+   "posts": 421,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
    "status": "ok"
   },
   "greenhouse": {
-   "posts": 5,
+   "posts": 6,
    "endpoints_ok": 28,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 445,
+  "input": 443,
   "dup_same_id": 29,
-  "dup_exact_key": 7,
+  "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 408,
-  "removed": 37,
+  "output": 407,
+  "removed": 36,
   "examples": {
    "exact_key": [
     {
@@ -55,28 +55,24 @@
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Customer Service Associate | Elevate X Solutions | Faridabad, Gurgaon (internshala)",
-     "dropped": "Customer Service Associate | Elevate X Solutions | Faridabad, Gurgaon (internshala)"
+     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)"
     },
     {
-     "kept": "Customer Service Associate | Wehire Talent Solutions | Mumbai (internshala)",
-     "dropped": "Customer Service Associate | Wehire Talent Solutions | Mumbai (internshala)"
-    },
-    {
-     "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
-     "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
+     "kept": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)",
+     "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
     },
     {
      "kept": "Course Developer (My SQL & SQL) | SelfCode Academy | Work from home (internshala)",
-     "dropped": "Course Developer(Microsoft Azure) | SelfCode Academy | Work from home (internshala)"
+     "dropped": "Course Developer (Mastering Artificial Intelligence) | SelfCode Academy | Work from home (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst (Pre-sales) | ViralChilly | Jaipur (internshala)"
+     "kept": "Digital Marketing Manager | Impresio Studio | Ahmednagar (internshala)",
+     "dropped": "Digital Marketing Manager | Impresio Studio | Ahmednagar (internshala)"
     },
     {
-     "kept": "Business Analyst (Post Sales) | ViralChilly | Jaipur (internshala)",
-     "dropped": "Business Analyst | ViralChilly | Jaipur (internshala)"
+     "kept": "Product Management Intern | Rubrik Job Board | Bangalore (greenhouse)",
+     "dropped": "Product Management Intern | Rubrik Job Board | Bangalore (greenhouse)"
     }
    ],
    "fuzzy": [
@@ -88,12 +84,12 @@
    ]
   }
  },
- "live_posts": 408,
- "new_today": 103,
+ "live_posts": 407,
+ "new_today": 109,
  "by_role": [
   [
    "Sales & Business Development",
-   93
+   94
   ],
   [
    "Software Engineering",
@@ -101,7 +97,7 @@
   ],
   [
    "Marketing & Content",
-   62
+   59
   ],
   [
    "Operations & Customer Support",
@@ -109,23 +105,23 @@
   ],
   [
    "Data Science & AI/ML",
-   42
-  ],
-  [
-   "HR & Recruiting",
-   18
-  ],
-  [
-   "Finance & Accounting",
-   13
+   38
   ],
   [
    "Product & Design",
-   13
+   16
+  ],
+  [
+   "HR & Recruiting",
+   16
+  ],
+  [
+   "Finance & Accounting",
+   14
   ],
   [
    "Core Engineering",
-   10
+   12
   ],
   [
    "QA & Testing",
@@ -133,60 +129,60 @@
   ],
   [
    "DevOps, Cloud & IT",
-   9
+   8
   ],
   [
    "Other",
-   3
+   5
   ]
  ],
  "by_city": [
   [
    "Remote",
-   119
+   115
   ],
   [
    "Mumbai",
-   67
-  ],
-  [
-   "Multiple",
-   44
+   61
   ],
   [
    "Bengaluru",
-   30
+   39
+  ],
+  [
+   "Multiple",
+   38
+  ],
+  [
+   "Delhi",
+   17
   ],
   [
    "Jaipur",
    17
   ],
   [
-   "Delhi",
-   13
-  ],
-  [
    "Pune",
-   12
+   15
   ],
   [
-   "Ahmedabad",
-   11
+   "Noida",
+   10
+  ],
+  [
+   "Gurugram",
+   10
   ],
   [
    "Hyderabad",
-   11
-  ],
-  [
-   "Indore",
-   9
+   10
   ],
   [
    "Chennai",
    9
   ],
   [
-   "Noida",
+   "Ahmedabad",
    9
   ],
   [
@@ -194,8 +190,8 @@
    8
   ],
   [
-   "Gurugram",
-   6
+   "Indore",
+   7
   ],
   [
    "Lucknow",
@@ -204,23 +200,23 @@
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 4,
-  "posts_tagged": 76,
-  "prompt_tokens": 6658,
-  "completion_tokens": 2180,
+  "requests": 5,
+  "posts_tagged": 83,
+  "prompt_tokens": 7496,
+  "completion_tokens": 2022,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.004934,
-  "cost_per_1000_posts_usd": 0.0649
+  "cost_usd": 0.004907,
+  "cost_per_1000_posts_usd": 0.0591
  },
  "llm_totals": {
-  "prompt_tokens": 260668,
-  "completion_tokens": 76145,
-  "posts_tagged": 2966,
-  "cost_usd": 0.179385,
-  "cost_per_1000_posts_usd": 0.0605,
+  "prompt_tokens": 268164,
+  "completion_tokens": 78167,
+  "posts_tagged": 3049,
+  "cost_usd": 0.184292,
+  "cost_per_1000_posts_usd": 0.0604,
   "model": "gemini-3.1-flash-lite"
  }
 }
