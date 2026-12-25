@@ -18292,5 +18292,281 @@
   "city": "Delhi",
   "by": "llm",
   "model": "gemini-3.1-flash-lite"
+ },
+ "38771d9a18952cc9": {
+  "role": "Sales & Business Development",
+  "city": "Mumbai",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "a26b799027d54afa": {
+  "role": "Product & Design",
+  "city": "Agra",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "8bc398205eaeabfa": {
+  "role": "HR & Recruiting",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "cd8ea0870c73d151": {
+  "role": "Sales & Business Development",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "b09dbfeaed25ecbd": {
+  "role": "Software Engineering",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "d9722189f847f024": {
+  "role": "Operations & Customer Support",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "6ac1984e9bbb26b6": {
+  "role": "Sales & Business Development",
+  "city": "Multiple",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "bea2745286e3823a": {
+  "role": "Sales & Business Development",
+  "city": "Kolkata",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "7701a8233feeece7": {
+  "role": "HR & Recruiting",
+  "city": "Mumbai",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "94f9f7e8a67237df": {
+  "role": "Operations & Customer Support",
+  "city": "Bengaluru",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "cc7c3425e3dc1b76": {
+  "role": "Operations & Customer Support",
+  "city": "Multiple",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "7918d8c4aaa0331e": {
+  "role": "Operations & Customer Support",
+  "city": "Gurugram",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "b66234b507f2a532": {
+  "role": "Sales & Business Development",
+  "city": "Mumbai",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "63f4a0acba94b708": {
+  "role": "Sales & Business Development",
+  "city": "Ghaziabad",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "8ca6cb8b4977921f": {
+  "role": "Marketing & Content",
+  "city": "Mumbai",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "192622972a1bd3d6": {
+  "role": "HR & Recruiting",
+  "city": "Ludhiana",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "152e26b0755af6a7": {
+  "role": "Sales & Business Development",
+  "city": "Bengaluru",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "d89c1a40cd727f2d": {
+  "role": "Sales & Business Development",
+  "city": "Multiple",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "959f1fb65897fa04": {
+  "role": "HR & Recruiting",
+  "city": "Ludhiana",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "0f570f73394ea126": {
+  "role": "Marketing & Content",
+  "city": "Delhi",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "95baacdef550a913": {
+  "role": "Sales & Business Development",
+  "city": "Multiple",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "f516a48148bec1cc": {
+  "role": "QA & Testing",
+  "city": "Bengaluru",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "9ae575f880ae5aaa": {
+  "role": "Software Engineering",
+  "city": "Delhi",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "d017cc6b64f81432": {
+  "role": "Software Engineering",
+  "city": "Jodhpur",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "d6ccda9388dbded6": {
+  "role": "Software Engineering",
+  "city": "Bhubaneswar",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "edc3ea363de38260": {
+  "role": "Software Engineering",
+  "city": "Jaipur",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "971eebebf3a06688": {
+  "role": "QA & Testing",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "34598237798770da": {
+  "role": "Software Engineering",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "9b351fc9dc13fcb6": {
+  "role": "DevOps, Cloud & IT",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "cd9b86417f6f939d": {
+  "role": "Software Engineering",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "14e9506c8b940556": {
+  "role": "Software Engineering",
+  "city": "Hyderabad",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "8f4e250cac3226ed": {
+  "role": "Marketing & Content",
+  "city": "Bengaluru",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "e3fae3a70614b259": {
+  "role": "Operations & Customer Support",
+  "city": "Gwalior",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "5a44cbb476541634": {
+  "role": "Data Science & AI/ML",
+  "city": "Multiple",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "bad9b477325b5ffb": {
+  "role": "Data Science & AI/ML",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "c7ed581a70185242": {
+  "role": "Operations & Customer Support",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "be74d474970e8129": {
+  "role": "Marketing & Content",
+  "city": "Multiple",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "195b6c2c245bf6e1": {
+  "role": "Marketing & Content",
+  "city": "Kolkata",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "896ad166981d8090": {
+  "role": "Sales & Business Development",
+  "city": "Pune",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "374aa20f33472b27": {
+  "role": "Marketing & Content",
+  "city": "Multiple",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "5bc3029d6f1c386b": {
+  "role": "Marketing & Content",
+  "city": "Bengaluru",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "da66202ac8be2c03": {
+  "role": "Marketing & Content",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "431cfcc41e41da9b": {
+  "role": "Sales & Business Development",
+  "city": "Delhi",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "54db7e6f09910229": {
+  "role": "Marketing & Content",
+  "city": "Delhi",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "b428b33fa979b033": {
+  "role": "Sales & Business Development",
+  "city": "Mumbai",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
+ },
+ "caaaf4da0f743261": {
+  "role": "Sales & Business Development",
+  "city": "Remote",
+  "by": "llm",
+  "model": "gemini-3.1-flash-lite"
  }
 }

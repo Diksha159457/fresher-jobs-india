@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-24T09:12:18+00:00",
+ "run_at": "2026-12-25T09:23:46+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 421,
+  "internshala": 427,
   "greenhouse": 6,
   "lever": 16,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 421,
+   "posts": 427,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 443,
-  "dup_same_id": 29,
+  "input": 449,
+  "dup_same_id": 28,
   "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 407,
-  "removed": 36,
+  "output": 414,
+  "removed": 35,
   "examples": {
    "exact_key": [
     {
@@ -84,48 +84,48 @@
    ]
   }
  },
- "live_posts": 407,
- "new_today": 109,
+ "live_posts": 414,
+ "new_today": 70,
  "by_role": [
   [
    "Sales & Business Development",
-   94
+   91
   ],
   [
    "Software Engineering",
-   83
+   85
   ],
   [
    "Marketing & Content",
-   59
+   62
   ],
   [
    "Operations & Customer Support",
-   52
+   53
   ],
   [
    "Data Science & AI/ML",
-   38
-  ],
-  [
-   "Product & Design",
-   16
+   40
   ],
   [
    "HR & Recruiting",
-   16
+   20
   ],
   [
    "Finance & Accounting",
    14
   ],
   [
-   "Core Engineering",
+   "Product & Design",
    12
   ],
   [
    "QA & Testing",
-   10
+   12
+  ],
+  [
+   "Core Engineering",
+   12
   ],
   [
    "DevOps, Cloud & IT",
@@ -139,23 +139,19 @@
  "by_city": [
   [
    "Remote",
-   115
+   117
   ],
   [
    "Mumbai",
-   61
-  ],
-  [
-   "Bengaluru",
-   39
+   75
   ],
   [
    "Multiple",
-   38
+   42
   ],
   [
-   "Delhi",
-   17
+   "Bengaluru",
+   36
   ],
   [
    "Jaipur",
@@ -163,6 +159,10 @@
   ],
   [
    "Pune",
+   17
+  ],
+  [
+   "Delhi",
    15
   ],
   [
@@ -170,28 +170,28 @@
    10
   ],
   [
-   "Gurugram",
-   10
-  ],
-  [
-   "Hyderabad",
-   10
-  ],
-  [
-   "Chennai",
-   9
-  ],
-  [
-   "Ahmedabad",
-   9
-  ],
-  [
    "Kolkata",
    8
   ],
   [
+   "Gurugram",
+   8
+  ],
+  [
+   "Hyderabad",
+   7
+  ],
+  [
    "Indore",
    7
+  ],
+  [
+   "Ahmedabad",
+   7
+  ],
+  [
+   "Chennai",
+   6
   ],
   [
    "Lucknow",
@@ -200,23 +200,23 @@
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 5,
-  "posts_tagged": 83,
-  "prompt_tokens": 7496,
-  "completion_tokens": 2022,
+  "requests": 3,
+  "posts_tagged": 46,
+  "prompt_tokens": 4290,
+  "completion_tokens": 1172,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.004907,
-  "cost_per_1000_posts_usd": 0.0591
+  "cost_usd": 0.002831,
+  "cost_per_1000_posts_usd": 0.0615
  },
  "llm_totals": {
-  "prompt_tokens": 268164,
-  "completion_tokens": 78167,
-  "posts_tagged": 3049,
-  "cost_usd": 0.184292,
-  "cost_per_1000_posts_usd": 0.0604,
+  "prompt_tokens": 272454,
+  "completion_tokens": 79339,
+  "posts_tagged": 3095,
+  "cost_usd": 0.187123,
+  "cost_per_1000_posts_usd": 0.0605,
   "model": "gemini-3.1-flash-lite"
  }
 }
