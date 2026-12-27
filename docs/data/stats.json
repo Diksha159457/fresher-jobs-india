@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-26T08:56:30+00:00",
+ "run_at": "2026-12-27T09:17:17+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 427,
+  "internshala": 424,
   "greenhouse": 6,
   "lever": 16,
   "ashby": 0
  },
  "source_health": {
   "internshala": {
-   "posts": 427,
+   "posts": 424,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,12 +42,12 @@
   }
  },
  "dedupe": {
-  "input": 449,
-  "dup_same_id": 30,
+  "input": 446,
+  "dup_same_id": 27,
   "dup_exact_key": 8,
   "dup_fuzzy": 1,
   "output": 410,
-  "removed": 39,
+  "removed": 36,
   "examples": {
    "exact_key": [
     {
@@ -63,16 +63,16 @@
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
+     "kept": "Customer Service Associate | Elevate X Solutions | Faridabad, Gurgaon (internshala)",
+     "dropped": "Customer Service Associate | Elevate X Solutions | Faridabad, Gurgaon (internshala)"
+    },
+    {
      "kept": "QA Testing | MindCrawller Global Pvt Ltd | Indore (internshala)",
      "dropped": "QA Testing | MINDCRAWLLER GLOBAL PRIVATE LIMITED | Indore (internshala)"
     },
     {
      "kept": "Course Developer (C And C++ Beginner To Advance) | SelfCode Academy | Work from home (internshala)",
      "dropped": "Course Developer (My SQL & SQL) | SelfCode Academy | Work from home (internshala)"
-    },
-    {
-     "kept": "Course Developer (C And C++ Beginner To Advance) | SelfCode Academy | Work from home (internshala)",
-     "dropped": "Course Developer (Mastering Artificial Intelligence) | SelfCode Academy | Work from home (internshala)"
     },
     {
      "kept": "Digital Marketing Manager | Impresio Studio | Ahmednagar (internshala)",
@@ -93,35 +93,35 @@
   }
  },
  "live_posts": 410,
- "new_today": 85,
+ "new_today": 45,
  "by_role": [
   [
    "Sales & Business Development",
-   99
+   93
   ],
   [
    "Software Engineering",
-   81
+   80
   ],
   [
    "Marketing & Content",
-   64
+   65
   ],
   [
    "Operations & Customer Support",
-   52
+   53
   ],
   [
    "Data Science & AI/ML",
-   42
+   47
   ],
   [
    "HR & Recruiting",
-   19
+   20
   ],
   [
    "Product & Design",
-   12
+   15
   ],
   [
    "QA & Testing",
@@ -141,64 +141,64 @@
   ],
   [
    "Other",
-   6
+   2
   ]
  ],
  "by_city": [
   [
    "Remote",
-   124
+   109
   ],
   [
    "Mumbai",
-   62
+   73
   ],
   [
    "Multiple",
-   42
+   43
   ],
   [
    "Bengaluru",
-   41
+   34
   ],
   [
    "Jaipur",
-   22
+   24
   ],
   [
    "Delhi",
-   15
+   17
   ],
   [
    "Pune",
-   15
-  ],
-  [
-   "Noida",
-   11
-  ],
-  [
-   "Ahmedabad",
-   11
+   16
   ],
   [
    "Gurugram",
-   8
+   10
+  ],
+  [
+   "Ahmedabad",
+   10
+  ],
+  [
+   "Noida",
+   10
+  ],
+  [
+   "Kolkata",
+   6
   ],
   [
    "Indore",
    6
   ],
   [
-   "Chennai",
-   5
-  ],
-  [
-   "Kolkata",
-   5
-  ],
-  [
    "Hyderabad",
+   5
+  ],
+  [
+   "Chennai",
    5
   ],
   [
@@ -208,23 +208,23 @@
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 4,
-  "posts_tagged": 61,
-  "prompt_tokens": 5635,
-  "completion_tokens": 1487,
+  "requests": 2,
+  "posts_tagged": 28,
+  "prompt_tokens": 2538,
+  "completion_tokens": 759,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.003639,
-  "cost_per_1000_posts_usd": 0.0597
+  "cost_usd": 0.001773,
+  "cost_per_1000_posts_usd": 0.0633
  },
  "llm_totals": {
-  "prompt_tokens": 278089,
-  "completion_tokens": 80826,
-  "posts_tagged": 3156,
-  "cost_usd": 0.190762,
-  "cost_per_1000_posts_usd": 0.0604,
+  "prompt_tokens": 280627,
+  "completion_tokens": 81585,
+  "posts_tagged": 3184,
+  "cost_usd": 0.192535,
+  "cost_per_1000_posts_usd": 0.0605,
   "model": "gemini-3.1-flash-lite"
  }
 }
