@@ -1,25 +1,27 @@
 {
- "run_at": "2026-12-27T09:17:17+00:00",
+ "run_at": "2026-12-28T10:12:25+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 424,
-  "greenhouse": 6,
+  "internshala": 414,
+  "greenhouse": 4,
   "lever": 16,
-  "ashby": 0
+  "ashby": 1
  },
  "source_health": {
   "internshala": {
-   "posts": 424,
+   "posts": 414,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
    "status": "ok"
   },
   "greenhouse": {
-   "posts": 6,
-   "endpoints_ok": 28,
-   "endpoints_failed": 0,
-   "failed": {},
+   "posts": 4,
+   "endpoints_ok": 27,
+   "endpoints_failed": 1,
+   "failed": {
+    "enterpret": "404"
+   },
    "status": "ok"
   },
   "lever": {
@@ -32,28 +34,24 @@
    "status": "ok"
   },
   "ashby": {
-   "posts": 0,
+   "posts": 1,
    "endpoints_ok": 3,
    "endpoints_failed": 1,
    "failed": {
     "rocketlane": "404"
    },
-   "status": "down"
+   "status": "ok"
   }
  },
  "dedupe": {
-  "input": 446,
-  "dup_same_id": 27,
-  "dup_exact_key": 8,
+  "input": 435,
+  "dup_same_id": 28,
+  "dup_exact_key": 6,
   "dup_fuzzy": 1,
-  "output": 410,
-  "removed": 36,
+  "output": 400,
+  "removed": 35,
   "examples": {
    "exact_key": [
-    {
-     "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
-     "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
-    },
     {
      "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
@@ -69,10 +67,6 @@
     {
      "kept": "QA Testing | MindCrawller Global Pvt Ltd | Indore (internshala)",
      "dropped": "QA Testing | MINDCRAWLLER GLOBAL PRIVATE LIMITED | Indore (internshala)"
-    },
-    {
-     "kept": "Course Developer (C And C++ Beginner To Advance) | SelfCode Academy | Work from home (internshala)",
-     "dropped": "Course Developer (My SQL & SQL) | SelfCode Academy | Work from home (internshala)"
     },
     {
      "kept": "Digital Marketing Manager | Impresio Studio | Ahmednagar (internshala)",
@@ -92,40 +86,44 @@
    ]
   }
  },
- "live_posts": 410,
- "new_today": 45,
+ "live_posts": 400,
+ "new_today": 103,
  "by_role": [
   [
    "Sales & Business Development",
-   93
+   97
   ],
   [
    "Software Engineering",
-   80
+   82
   ],
   [
    "Marketing & Content",
-   65
+   58
   ],
   [
    "Operations & Customer Support",
-   53
+   52
   ],
   [
    "Data Science & AI/ML",
-   47
+   42
   ],
   [
    "HR & Recruiting",
-   20
-  ],
-  [
-   "Product & Design",
-   15
+   17
   ],
   [
    "QA & Testing",
    11
+  ],
+  [
+   "Product & Design",
+   11
+  ],
+  [
+   "DevOps, Cloud & IT",
+   10
   ],
   [
    "Core Engineering",
@@ -133,57 +131,57 @@
   ],
   [
    "Finance & Accounting",
-   8
-  ],
-  [
-   "DevOps, Cloud & IT",
    7
   ],
   [
    "Other",
-   2
+   4
   ]
  ],
  "by_city": [
   [
    "Remote",
-   109
+   114
   ],
   [
    "Mumbai",
-   73
-  ],
-  [
-   "Multiple",
-   43
+   56
   ],
   [
    "Bengaluru",
-   34
+   43
+  ],
+  [
+   "Multiple",
+   42
   ],
   [
    "Jaipur",
-   24
+   22
   ],
   [
    "Delhi",
-   17
-  ],
-  [
-   "Pune",
-   16
-  ],
-  [
-   "Gurugram",
-   10
+   18
   ],
   [
    "Ahmedabad",
-   10
+   15
+  ],
+  [
+   "Pune",
+   11
   ],
   [
    "Noida",
-   10
+   9
+  ],
+  [
+   "Hyderabad",
+   8
+  ],
+  [
+   "Gurugram",
+   6
   ],
   [
    "Kolkata",
@@ -194,36 +192,32 @@
    6
   ],
   [
-   "Hyderabad",
-   5
-  ],
-  [
    "Chennai",
    5
   ],
   [
-   "Jodhpur",
-   3
+   "Vadodara",
+   4
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 2,
-  "posts_tagged": 28,
-  "prompt_tokens": 2538,
-  "completion_tokens": 759,
+  "requests": 3,
+  "posts_tagged": 58,
+  "prompt_tokens": 5163,
+  "completion_tokens": 1586,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.001773,
+  "cost_usd": 0.00367,
   "cost_per_1000_posts_usd": 0.0633
  },
  "llm_totals": {
-  "prompt_tokens": 280627,
-  "completion_tokens": 81585,
-  "posts_tagged": 3184,
-  "cost_usd": 0.192535,
+  "prompt_tokens": 285790,
+  "completion_tokens": 83171,
+  "posts_tagged": 3242,
+  "cost_usd": 0.196205,
   "cost_per_1000_posts_usd": 0.0605,
   "model": "gemini-3.1-flash-lite"
  }
