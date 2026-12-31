@@ -1,15 +1,15 @@
 {
- "run_at": "2026-12-30T09:44:53+00:00",
+ "run_at": "2026-12-31T09:45:56+00:00",
  "first_run": false,
  "raw_by_source": {
-  "internshala": 419,
+  "internshala": 417,
   "greenhouse": 6,
   "lever": 16,
   "ashby": 1
  },
  "source_health": {
   "internshala": {
-   "posts": 419,
+   "posts": 417,
    "endpoints_ok": 9,
    "endpoints_failed": 0,
    "failed": {},
@@ -42,41 +42,45 @@
   }
  },
  "dedupe": {
-  "input": 442,
-  "dup_same_id": 27,
-  "dup_exact_key": 7,
+  "input": 440,
+  "dup_same_id": 26,
+  "dup_exact_key": 12,
   "dup_fuzzy": 1,
-  "output": 407,
-  "removed": 35,
+  "output": 401,
+  "removed": 39,
   "examples": {
    "exact_key": [
     {
-     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)",
+     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon, Noida (internshala)",
      "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
+    },
+    {
+     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon, Noida (internshala)",
+     "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
+    },
+    {
+     "kept": "Influencer Video Jockey (Tamil) | FRND | Work from home (internshala)",
+     "dropped": "Influencer Video Jockey (Telugu) | FRND | Work from home (internshala)"
+    },
+    {
+     "kept": "Influencer Video Jockey (Tamil) | FRND | Work from home (internshala)",
+     "dropped": "Influencer Video Jockey (Hindi) | FRND | Work from home (internshala)"
+    },
+    {
+     "kept": "Influencer Video Jockey (Tamil) | FRND | Work from home (internshala)",
+     "dropped": "Influencer Video Jockey (Malayalam) | FRND | Work from home (internshala)"
+    },
+    {
+     "kept": "Influencer Video Jockey (Tamil) | FRND | Work from home (internshala)",
+     "dropped": "Influencer Video Jockey (Kannada) | FRND | Work from home (internshala)"
     },
     {
      "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
      "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
-     "kept": "Business Development Associate | K12 Techno Service | Pune, Navi Mumbai, Coimbatore, Bangalore (internshala)",
-     "dropped": "Business Development Associate | K12 Techno Service | Pune, Mumbai, Bangalore (internshala)"
-    },
-    {
-     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)",
+     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon, Noida (internshala)",
      "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
-    },
-    {
-     "kept": "QA Testing | MindCrawller Global Pvt Ltd | Indore (internshala)",
-     "dropped": "QA Testing | MINDCRAWLLER GLOBAL PRIVATE LIMITED | Indore (internshala)"
-    },
-    {
-     "kept": "Course Developer (Machine Learning With Python) | SelfCode Academy | Work from home (internshala)",
-     "dropped": "Course Developer (Ultimate Front - End Web Development) | SelfCode Academy | Work from home (internshala)"
-    },
-    {
-     "kept": "Product Management Intern | Rubrik Job Board | Bangalore (greenhouse)",
-     "dropped": "Product Management Intern | Rubrik Job Board | Bangalore (greenhouse)"
     }
    ],
    "fuzzy": [
@@ -88,40 +92,40 @@
    ]
   }
  },
- "live_posts": 407,
- "new_today": 130,
+ "live_posts": 401,
+ "new_today": 94,
  "by_role": [
   [
    "Sales & Business Development",
-   97
+   93
   ],
   [
    "Software Engineering",
-   92
+   91
   ],
   [
    "Marketing & Content",
-   56
+   57
   ],
   [
    "Operations & Customer Support",
-   54
+   53
   ],
   [
    "Data Science & AI/ML",
-   50
+   43
   ],
   [
    "HR & Recruiting",
-   16
-  ],
-  [
-   "DevOps, Cloud & IT",
-   9
+   15
   ],
   [
    "Finance & Accounting",
-   9
+   14
+  ],
+  [
+   "DevOps, Cloud & IT",
+   10
   ],
   [
    "QA & Testing",
@@ -129,97 +133,97 @@
   ],
   [
    "Product & Design",
-   6
-  ],
-  [
-   "Core Engineering",
-   5
+   8
   ],
   [
    "Other",
    5
+  ],
+  [
+   "Core Engineering",
+   4
   ]
  ],
  "by_city": [
   [
    "Remote",
-   128
-  ],
-  [
-   "Multiple",
-   48
+   129
   ],
   [
    "Mumbai",
-   48
+   56
+  ],
+  [
+   "Multiple",
+   46
   ],
   [
    "Bengaluru",
-   35
-  ],
-  [
-   "Delhi",
-   25
+   31
   ],
   [
    "Jaipur",
    21
   ],
   [
+   "Delhi",
+   20
+  ],
+  [
    "Ahmedabad",
    13
   ],
   [
-   "Gurugram",
-   12
-  ],
-  [
-   "Noida",
-   12
-  ],
-  [
    "Hyderabad",
-   11
+   12
   ],
   [
    "Pune",
+   11
+  ],
+  [
+   "Noida",
+   11
+  ],
+  [
+   "Gurugram",
    9
   ],
   [
    "Kolkata",
-   6
+   9
   ],
   [
    "Indore",
    5
   ],
   [
-   "Vadodara",
+   "Chennai",
    4
   ],
   [
-   "Chennai",
+   "India",
    3
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
   "requests": 4,
-  "posts_tagged": 79,
-  "prompt_tokens": 7037,
-  "completion_tokens": 2490,
+  "posts_tagged": 64,
+  "prompt_tokens": 5861,
+  "completion_tokens": 1561,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.005494,
-  "cost_per_1000_posts_usd": 0.0695
+  "cost_usd": 0.003807,
+  "cost_per_1000_posts_usd": 0.0595
  },
  "llm_totals": {
-  "prompt_tokens": 299380,
-  "completion_tokens": 87851,
-  "posts_tagged": 3397,
-  "cost_usd": 0.206622,
+  "prompt_tokens": 305241,
+  "completion_tokens": 89412,
+  "posts_tagged": 3461,
+  "cost_usd": 0.210429,
   "cost_per_1000_posts_usd": 0.0608,
   "model": "gemini-3.1-flash-lite"
  }
