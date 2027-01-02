@@ -1,9 +1,9 @@
 {
- "run_at": "2027-01-01T10:05:12+00:00",
+ "run_at": "2027-01-02T09:30:01+00:00",
  "first_run": false,
  "raw_by_source": {
   "internshala": 417,
-  "greenhouse": 6,
+  "greenhouse": 4,
   "lever": 16,
   "ashby": 1
  },
@@ -16,10 +16,12 @@
    "status": "ok"
   },
   "greenhouse": {
-   "posts": 6,
-   "endpoints_ok": 28,
-   "endpoints_failed": 0,
-   "failed": {},
+   "posts": 4,
+   "endpoints_ok": 27,
+   "endpoints_failed": 1,
+   "failed": {
+    "enterpret": "404"
+   },
    "status": "ok"
   },
   "lever": {
@@ -42,12 +44,12 @@
   }
  },
  "dedupe": {
-  "input": 440,
-  "dup_same_id": 28,
-  "dup_exact_key": 9,
+  "input": 438,
+  "dup_same_id": 25,
+  "dup_exact_key": 6,
   "dup_fuzzy": 2,
-  "output": 401,
-  "removed": 39,
+  "output": 405,
+  "removed": 33,
   "examples": {
    "exact_key": [
     {
@@ -55,32 +57,24 @@
      "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
     },
     {
+     "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
+     "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
+    },
+    {
      "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)",
-     "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon, Noida (internshala)"
-    },
-    {
-     "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
-     "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
-    },
-    {
-     "kept": "Customer Service Associate | Elevate X Solutions | Gurgaon, Noida (internshala)",
      "dropped": "Customer Service Associate | Elevate X Solutions | Gurgaon (internshala)"
-    },
-    {
-     "kept": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)",
-     "dropped": "Customer Service Executive | Wehire Talent Solutions | Mumbai (internshala)"
     },
     {
      "kept": "Course Developer (Machine Learning With Python) | SelfCode Academy | Work from home (internshala)",
      "dropped": "Course Developer (Ultimate Front - End Web Development) | SelfCode Academy | Work from home (internshala)"
     },
     {
-     "kept": "MERN Stack | Maxgen Technologies Private Limited | Ahmedabad, Rajkot, Anand (internshala)",
-     "dropped": "MERN Stack | Maxgen Technologies Private Limited | Ahmedabad, Mehsana, Rajkot (internshala)"
+     "kept": "Campus Ambassador | Sherlocks Life | Work from home (internshala)",
+     "dropped": "Campus Ambassador | Sherlocks Life | Work from home (internshala)"
     },
     {
-     "kept": "Digital Marketing Manager | Impresio Studio | Ahmednagar (internshala)",
-     "dropped": "Digital Marketing Manager | Impresio Studio | Ahmednagar (internshala)"
+     "kept": "Product Management Intern | Rubrik Job Board | Bangalore (greenhouse)",
+     "dropped": "Product Management Intern | Rubrik Job Board | Bangalore (greenhouse)"
     }
    ],
    "fuzzy": [
@@ -97,20 +91,20 @@
    ]
   }
  },
- "live_posts": 401,
- "new_today": 51,
+ "live_posts": 405,
+ "new_today": 61,
  "by_role": [
   [
    "Sales & Business Development",
-   95
+   102
   ],
   [
    "Software Engineering",
-   91
+   88
   ],
   [
    "Marketing & Content",
-   55
+   58
   ],
   [
    "Operations & Customer Support",
@@ -118,26 +112,26 @@
   ],
   [
    "Data Science & AI/ML",
-   42
+   44
   ],
   [
    "HR & Recruiting",
-   18
+   17
   ],
   [
    "Finance & Accounting",
-   13
-  ],
-  [
-   "DevOps, Cloud & IT",
-   10
-  ],
-  [
-   "Product & Design",
-   9
+   12
   ],
   [
    "QA & Testing",
+   9
+  ],
+  [
+   "DevOps, Cloud & IT",
+   8
+  ],
+  [
+   "Product & Design",
    8
   ],
   [
@@ -146,33 +140,33 @@
   ],
   [
    "Other",
-   4
+   3
   ]
  ],
  "by_city": [
   [
    "Remote",
-   114
+   126
   ],
   [
    "Mumbai",
-   56
+   57
   ],
   [
    "Multiple",
-   46
-  ],
-  [
-   "Delhi",
-   32
+   42
   ],
   [
    "Bengaluru",
-   30
+   33
   ],
   [
    "Jaipur",
-   23
+   21
+  ],
+  [
+   "Delhi",
+   20
   ],
   [
    "Ahmedabad",
@@ -183,53 +177,53 @@
    12
   ],
   [
+   "Noida",
+   10
+  ],
+  [
    "Pune",
-   12
+   10
   ],
   [
    "Kolkata",
    10
   ],
   [
-   "Noida",
+   "Gurugram",
    10
   ],
   [
-   "Gurugram",
-   8
-  ],
-  [
    "Chennai",
-   5
+   6
   ],
   [
    "Indore",
-   5
+   6
   ],
   [
-   "Vadodara",
+   "Mohali",
    3
   ]
  ],
  "llm": {
   "model": "gemini-3.1-flash-lite",
-  "requests": 2,
-  "posts_tagged": 23,
-  "prompt_tokens": 2226,
-  "completion_tokens": 588,
+  "requests": 3,
+  "posts_tagged": 42,
+  "prompt_tokens": 3932,
+  "completion_tokens": 1243,
   "price_per_m_in_out_usd": [
    0.25,
    1.5
   ],
-  "cost_usd": 0.001438,
-  "cost_per_1000_posts_usd": 0.0625
+  "cost_usd": 0.002848,
+  "cost_per_1000_posts_usd": 0.0678
  },
  "llm_totals": {
-  "prompt_tokens": 307467,
-  "completion_tokens": 90000,
-  "posts_tagged": 3484,
-  "cost_usd": 0.211868,
-  "cost_per_1000_posts_usd": 0.0608,
+  "prompt_tokens": 311399,
+  "completion_tokens": 91243,
+  "posts_tagged": 3526,
+  "cost_usd": 0.214716,
+  "cost_per_1000_posts_usd": 0.0609,
   "model": "gemini-3.1-flash-lite"
  }
 }
